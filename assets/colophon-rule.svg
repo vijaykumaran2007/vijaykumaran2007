@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 66" width="1200" height="66" role="img" aria-label="Research, Empirical Verification, Edge Deployment">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .marker { animation: glide 9s ease-in-out infinite; }
+      @keyframes glide {
+        0%   { transform: translateX(60px); opacity: 0; }
+        12%  { opacity: 1; }
+        88%  { opacity: 1; }
+        100% { transform: translateX(1140px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="66" fill="none"/>
+  <!-- Architectural ruler hairline -->
+  <line x1="0" y1="14" x2="1200" y2="14" stroke="#262B31" stroke-width="1"/>
+  <path d="M0,10 V18 M120,11 V17 M240,11 V17 M360,11 V17 M480,11 V17 M600,9 V19 M720,11 V17 M840,11 V17 M960,11 V17 M1080,11 V17 M1199,10 V18" stroke="#39404A" stroke-width="1"/>
+
+  <!-- Calm traveling amber crosshair -->
+  <g class="marker">
+    <line x1="0" y1="6" x2="0" y2="22" stroke="#D89A4E" stroke-width="1.3"/>
+    <circle cx="0" cy="14" r="2.2" fill="#D89A4E"/>
+  </g>
+
+  <text class="mono" x="600" y="47" text-anchor="middle" font-size="10.5" letter-spacing="2.8" fill="#6E747C">RESEARCH  ·  EMPIRICAL VERIFICATION  ·  EDGE DEPLOYMENT</text>
+</svg>

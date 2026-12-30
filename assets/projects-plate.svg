@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 476" width="1200" height="476" role="img" aria-label="Selected Research and Technical Projects">
+  <defs>
+    <clipPath id="featClip">
+      <rect x="780" y="34" width="384" height="148"/>
+    </clipPath>
+    <style>
+      .serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+      .sans  { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .pulseA { animation: opPulse 4.6s ease-in-out 0.0s infinite; }
+      .pulseB { animation: opPulse 4.6s ease-in-out 1.5s infinite; }
+      .pulseC { animation: opPulse 4.6s ease-in-out 3.0s infinite; }
+      .dashFlow { stroke-dasharray: 6 6; animation: dash 14s linear infinite; }
+      .bandMove { animation: breatheBand 6.5s ease-in-out infinite; }
+      .reticle { animation: reticleBreath 5s ease-in-out infinite; transform-origin: 599px 395px; }
+      .nodeOrbit { animation: spinNode 18s linear infinite; transform-origin: 1036px 395px; }
+      @keyframes opPulse {
+        0%, 100% { opacity: 0.4; }
+        45%, 55% { opacity: 1; }
+      }
+      @keyframes dash {
+        from { stroke-dashoffset: 48; }
+        to   { stroke-dashoffset: 0; }
+      }
+      @keyframes breatheBand {
+        0%, 100% { opacity: 0.3; }
+        50%      { opacity: 0.85; }
+      }
+      @keyframes reticleBreath {
+        0%, 100% { transform: scale(0.95); opacity: 0.65; }
+        50%      { transform: scale(1.04); opacity: 1; }
+      }
+      @keyframes spinNode {
+        from { transform: rotate(0deg); }
+        to   { transform: rotate(360deg); }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer architectural monograph plate (NO rounded card soup) -->
+  <rect x="0" y="0" width="1200" height="476" fill="#0C0E10"/>
+  <rect x="1" y="1" width="1198" height="474" fill="none" stroke="#262B31" stroke-width="1"/>
+  <path d="M1,18 L1,1 L18,1 M1182,1 L1199,1 L1199,18 M1,458 L1,475 L18,475 M1182,475 L1199,475 L1199,458" fill="none" stroke="#D89A4E" stroke-opacity="0.7" stroke-width="1.2"/>
+
+  <!-- ══════════════════════════════════════════════════════════════════ -->
+  <!-- TOP FEATURE PLATE (Asymmetric Hero Project: Chandrayaan-2)         -->
+  <!-- ══════════════════════════════════════════════════════════════════ -->
+  <rect x="1" y="1" width="1198" height="214" fill="#121518"/>
+  <text class="mono" x="40" y="42" font-size="10.5" letter-spacing="2" fill="#D89A4E">01  /  FEATURED RESEARCH  ·  SIH 2026  ·  ONGOING</text>
+  <text class="serif" x="40" y="84" font-size="30" fill="#ECEAE4">Chandrayaan-2 Image Correspondence</text>
+  <text class="sans" x="40" y="116" font-size="14.5" fill="#A8ACB2">Multi-modal registration pipeline for OHRC, TMC-2, and IIRS lunar imagery robust to</text>
+  <text class="sans" x="40" y="138" font-size="14.5" fill="#A8ACB2">sun-angle, sensor, and scale shifts using NISR matching (log-Gabor, phase correlation)</text>
+  <text class="sans" x="40" y="160" font-size="14.5" fill="#A8ACB2">on a SIFT prior with USAC-MAGSAC and LightGlue fallback.</text>
+  <text class="mono" x="40" y="190" font-size="11" letter-spacing="0.8" fill="#6E747C">PYTHON  ·  OPENCV  ·  PYTORCH  ·  NUMPY  ·  LIGHTGLUE<tspan fill="#D89A4E">     —     OUTPERFORMED SIFT &amp; RIFT2 (5/5)</tspan></text>
+
+  <!-- Feature optical diagram: Keypoint Correspondence Schematic -->
+  <rect x="780" y="34" width="384" height="148" fill="#0C0E10" stroke="#262B31" stroke-width="1"/>
+  <g clip-path="url(#featClip)">
+    <!-- Left frame: OHRC -->
+    <rect x="802" y="54" width="128" height="106" fill="none" stroke="#39404A" stroke-width="1"/>
+    <path d="M802,90 H930 M802,126 H930 M845,54 V160 M888,54 V160" stroke="#1C2026" stroke-width="1"/>
+    <text class="mono" x="808" y="68" font-size="9" letter-spacing="1" fill="#6E747C">OHRC</text>
+
+    <!-- Right frame: TMC-2 (scaled/offset representation) -->
+    <rect x="1014" y="60" width="128" height="94" fill="none" stroke="#39404A" stroke-width="1"/>
+    <path d="M1014,91 H1142 M1014,122 H1142 M1056,60 V154 M1099,60 V154" stroke="#1C2026" stroke-width="1"/>
+    <text class="mono" x="1020" y="74" font-size="9" letter-spacing="1" fill="#6E747C">TMC-2</text>
+
+    <!-- Animated correspondence tie-lines -->
+    <g class="dashFlow" fill="none" stroke="#D89A4E" stroke-opacity="0.72" stroke-width="1.1">
+      <line x1="836" y1="86" x2="1048" y2="88"/>
+      <line x1="896" y1="108" x2="1102" y2="102"/>
+      <line x1="860" y1="142" x2="1076" y2="136"/>
+    </g>
+
+    <!-- Matched keypoints -->
+    <g class="pulseA" fill="#D89A4E">
+      <circle cx="836" cy="86" r="3"/>
+      <circle cx="1048" cy="88" r="3"/>
+    </g>
+    <g class="pulseB" fill="#ECEAE4">
+      <circle cx="896" cy="108" r="2.8"/>
+      <circle cx="1102" cy="102" r="2.8"/>
+    </g>
+    <g class="pulseC" fill="#D89A4E">
+      <circle cx="860" cy="142" r="3"/>
+      <circle cx="1076" cy="136" r="3"/>
+    </g>
+
+    <text class="mono" x="972" y="174" text-anchor="middle" font-size="8.5" letter-spacing="1.2" fill="#6E747C">NISR  ↔  USAC-MAGSAC</text>
+  </g>
+
+  <!-- Crisp horizontal rule separating feature plate and 3-column index -->
+  <line x1="1" y1="216" x2="1199" y2="216" stroke="#262B31" stroke-width="1"/>
+
+  <!-- Vertical dividers for 3-column bottom index -->
+  <line x1="400" y1="216" x2="400" y2="475" stroke="#262B31" stroke-width="1"/>
+  <line x1="800" y1="216" x2="800" y2="475" stroke="#262B31" stroke-width="1"/>
+
+  <!-- ══════════════════════════════════════════════════════════════════ -->
+  <!-- COL 02: AtmosFuse                                                  -->
+  <!-- ══════════════════════════════════════════════════════════════════ -->
+  <text class="mono" x="36" y="254" font-size="10.5" letter-spacing="1.8" fill="#D89A4E">02  /  SIH 2026</text>
+  <text class="serif" x="36" y="288" font-size="25" fill="#ECEAE4">AtmosFuse</text>
+  <text class="sans" x="36" y="318" font-size="13.5" fill="#A8ACB2">Adaptive AI–NWP weather forecast fusion</text>
+  <text class="sans" x="36" y="338" font-size="13.5" fill="#A8ACB2">with a Trust &amp; Reliability Engine, calibrated</text>
+  <text class="sans" x="36" y="358" font-size="13.5" fill="#A8ACB2">P10/P50/P90 uncertainty &amp; closed-loop skill checks.</text>
+
+  <!-- Minimalist animated probability envelope motif (not a noisy chart) -->
+  <g transform="translate(36, 376)">
+    <path class="bandMove" d="M0,26 Q42,6 84,18 T168,14 L168,36 Q126,28 84,38 T0,34 Z" fill="#D89A4E" fill-opacity="0.18"/>
+    <path d="M0,30 Q42,16 84,26 T168,24" fill="none" stroke="#D89A4E" stroke-width="1.3"/>
+    <path d="M0,26 Q42,6 84,18 T168,14" fill="none" stroke="#39404A" stroke-width="0.9" stroke-dasharray="3 3"/>
+    <path d="M0,34 Q42,28 84,38 T168,36" fill="none" stroke="#39404A" stroke-width="0.9" stroke-dasharray="3 3"/>
+    <text class="mono" x="180" y="22" font-size="9" letter-spacing="1" fill="#6E747C">P10 / P50 / P90</text>
+    <text class="mono" x="180" y="35" font-size="9" letter-spacing="1" fill="#D89A4E">RECALIBRATING</text>
+  </g>
+  <text class="mono" x="36" y="446" font-size="10.5" letter-spacing="0.6" fill="#6E747C">PYTORCH · SCIPY · NUMPY · PANDAS</text>
+
+  <!-- ══════════════════════════════════════════════════════════════════ -->
+  <!-- COL 03: CattleScan                                                 -->
+  <!-- ══════════════════════════════════════════════════════════════════ -->
+  <text class="mono" x="436" y="254" font-size="10.5" letter-spacing="1.8" fill="#D89A4E">03  /  ON-DEVICE EDGE AI</text>
+  <text class="serif" x="436" y="288" font-size="25" fill="#ECEAE4">CattleScan</text>
+  <text class="sans" x="436" y="318" font-size="13.5" fill="#A8ACB2">Offline Flutter vision pipeline running a</text>
+  <text class="sans" x="436" y="338" font-size="13.5" fill="#A8ACB2">custom INT8-quantized TFLite classifier &amp;</text>
+  <text class="sans" x="436" y="358" font-size="13.5" fill="#A8ACB2">ML Kit for sub-second breed localization.</text>
+
+  <!-- Minimalist animated bounding-box reticle -->
+  <g>
+    <g class="reticle" stroke="#D89A4E" stroke-width="1.3" fill="none">
+      <path d="M582,380 H572 V390 M616,380 H626 V390 M582,410 H572 V400 M616,410 H626 V400"/>
+      <rect x="593" y="389" width="12" height="12" stroke="#ECEAE4" stroke-opacity="0.55" stroke-width="0.9"/>
+    </g>
+    <text class="mono" x="436" y="394" font-size="9" letter-spacing="1" fill="#6E747C">INT8 QUANTIZED</text>
+    <text class="mono" x="436" y="407" font-size="9" letter-spacing="1" fill="#D89A4E">OFFLINE &lt;1s</text>
+    <text class="mono" x="646" y="394" font-size="9" letter-spacing="1" fill="#6E747C">ONGOLE · JERSEY</text>
+    <text class="mono" x="646" y="407" font-size="9" letter-spacing="1" fill="#6E747C">MURRAH</text>
+  </g>
+  <text class="mono" x="436" y="446" font-size="10.5" letter-spacing="0.6" fill="#6E747C">FLUTTER · DART · TFLITE · ML KIT</text>
+
+  <!-- ══════════════════════════════════════════════════════════════════ -->
+  <!-- COL 04: Sentinel3                                                  -->
+  <!-- ══════════════════════════════════════════════════════════════════ -->
+  <text class="mono" x="836" y="254" font-size="10.5" letter-spacing="1.8" fill="#D89A4E">04  /  2ND RUNNER-UP · INTL. HACK</text>
+  <text class="serif" x="836" y="288" font-size="25" fill="#ECEAE4">Sentinel3</text>
+  <text class="sans" x="836" y="318" font-size="13.5" fill="#A8ACB2">Multimodal agentic EHR combining medical</text>
+  <text class="sans" x="836" y="338" font-size="13.5" fill="#A8ACB2">image diagnostics, outbreak detection &amp;</text>
+  <text class="sans" x="836" y="358" font-size="13.5" fill="#A8ACB2">clinical reasoning in a Dockerized stack.</text>
+
+  <!-- Minimalist 3-node fusion ring -->
+  <g>
+    <circle cx="1036" cy="395" r="18" fill="none" stroke="#2C323A" stroke-width="1"/>
+    <circle cx="1036" cy="395" r="4" fill="#D89A4E"/>
+    <g class="nodeOrbit">
+      <circle cx="1036" cy="377" r="2.6" fill="#D89A4E"/>
+      <circle cx="1051.6" cy="404" r="2.6" fill="#ECEAE4"/>
+      <circle cx="1020.4" cy="404" r="2.6" fill="#8C9096"/>
+    </g>
+    <text class="mono" x="836" y="394" font-size="9" letter-spacing="1" fill="#6E747C">3-LAYER FUSION</text>
+    <text class="mono" x="836" y="407" font-size="9" letter-spacing="1" fill="#D89A4E">DOCKERIZED</text>
+  </g>
+  <text class="mono" x="836" y="446" font-size="10.5" letter-spacing="0.6" fill="#D89A4E">SENTINEL3AI.VERCEL.APP  →</text>
+</svg>
