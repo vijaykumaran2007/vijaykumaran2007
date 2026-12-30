@@ -1,11 +1,8 @@
-<table width="100%">
-<tr>
-<td width="76%" valign="middle">
-<p><sub>vijaykumaran2007 · Coimbatore, Tamil Nadu</sub></p>
-<h1>Vijay Adithiya E</h1>
-<p><strong>Computer Science Student &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; Computer Vision &nbsp;·&nbsp; Edge AI</strong></p>
-<p>Second-year B.E. Computer Science undergraduate at PSG iTech (CGPA: 8.6/10) seeking a Student Researcher internship in Machine Learning, Computer Vision, or Multimodal AI. Focused on end-to-end vision pipelines, uncertainty quantification, and edge AI deployment.</p>
-<p>
+<div align="center">
+  <img src="./assets/hero-banner.svg" alt="Vijay Adithiya E — Machine Learning, Computer Vision, Edge AI" width="100%" />
+</div>
+
+<p align="center">
   <a href="https://madebyvj.web.app/">Portfolio</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/vijay-adithiya/">LinkedIn</a>
@@ -14,58 +11,44 @@
   &nbsp;·&nbsp;
   <a href="mailto:vijaykumaran2007@gmail.com">Email</a>
 </p>
-</td>
-<td width="24%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/228206349?v=4" width="140" alt="Vijay Adithiya E" />
-</td>
-</tr>
-</table>
 
 <br />
 
-## Education
+Second-year B.E. Computer Science undergraduate at **PSG Institute of Technology and Applied Research** (Anna University, CGPA: **8.6 / 10**) seeking a **Student Researcher internship** in Machine Learning, Computer Vision, or Multimodal AI. Focused on end-to-end vision pipelines, uncertainty quantification, and edge AI deployment.
 
-**PSG Institute of Technology and Applied Research, Anna University** — Coimbatore  
-B.E. in Computer Science & Engineering · CGPA: **8.6 / 10** · 2025 – Expected 2029  
-*Relevant Coursework:* Linear Algebra, Data Structures & Algorithms, Discrete Mathematics, Object-Oriented Programming, Engineering Mathematics
+<br />
 
-## Technical Skills
+<div align="center">
+  <img src="./assets/focus-strip.svg" alt="Research focus: Image Registration, Probabilistic Fusion, Quantized Edge AI, Multimodal Systems" width="100%" />
+</div>
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | Python, C++ (Competitive Programming), Java, Dart, SQL |
-| **ML & Computer Vision** | PyTorch, TensorFlow Lite, OpenCV, scikit-learn, Google ML Kit, NumPy, Pandas, SciPy, Model Quantization & Fine-Tuning |
-| **Development & Deployment** | Docker, Linux, Flutter, Firebase, REST APIs, Git |
+<br />
 
 ## Research & Technical Projects
 
-### Multi-Modal, Sun-Angle and Scale-Invariant Image Correspondence (Chandrayaan-2)
-<sub>SIH 2026 · Ongoing &nbsp;|&nbsp; Python, OpenCV, PyTorch, NumPy, LightGlue</sub>
+<div align="center">
+  <img src="./assets/project-cards.svg" alt="Featured projects: Chandrayaan-2 Image Correspondence, AtmosFuse, CattleScan, and Sentinel3" width="100%" />
+</div>
 
-- Designing a registration pipeline for Chandrayaan-2 OHRC, TMC-2, and IIRS images robust to sun-angle, sensor, and scale differences.
-- Implementing NISR matching (log-Gabor maps, phase correlation) on a SIFT prior, with USAC-MAGSAC and a LightGlue fallback.
-- Validating on 25% held-out checkpoints; NISR outperformed SIFT and RIFT2 in all 5 test cases.
+<br />
 
-### AtmosFuse — Adaptive AI–NWP Weather Forecast Fusion
-<sub>Smart India Hackathon (SIH) 2026 &nbsp;|&nbsp; Python, PyTorch, NumPy, Pandas, SciPy, Probabilistic Forecasting</sub>
+<details>
+<summary><b>Project details &amp; live links</b></summary>
+<br />
 
-- Designed an adaptive fusion framework combining AI model outputs with numerical weather prediction (NWP) forecasts.
-- Developed a Trust & Reliability Engine to assess the reliability of each forecast source during fusion.
-- Produced calibrated uncertainty estimates (P10/P50/P90) and extreme-event probability guidance.
-- Incorporated a closed-loop verification pipeline evaluating forecast skill and continuously recalibrating source weights.
+- **Multi-Modal, Sun-Angle and Scale-Invariant Image Correspondence (Chandrayaan-2)** — *SIH 2026 · Ongoing*  
+  Designing a registration pipeline for Chandrayaan-2 OHRC, TMC-2, and IIRS imagery using NISR matching (log-Gabor maps, phase correlation) on a SIFT prior with USAC-MAGSAC and LightGlue fallback. Validated on 25% held-out checkpoints; NISR outperformed SIFT and RIFT2 in all 5 test cases.
 
-### CattleScan — On-Device Computer Vision for Livestock Breed Classification
-<sub>Flutter, Dart, TensorFlow Lite, Google ML Kit, Computer Vision</sub>
+- **AtmosFuse — Adaptive AI–NWP Weather Forecast Fusion** — *SIH 2026*  
+  Built an adaptive fusion framework combining AI model outputs with NWP forecasts, featuring a Trust &amp; Reliability Engine, calibrated uncertainty estimates (P10/P50/P90), extreme-event probability guidance, and a closed-loop recalibration pipeline.
 
-- Engineered an on-device vision pipeline in Flutter using a custom TensorFlow Lite classifier and Google ML Kit to identify cattle and buffalo breeds (Ongole, Jersey, Murrah).
-- Applied INT8 post-training quantization and asset optimization for sub-second offline edge inference on mobile devices.
-- Implemented real-time bounding-box localization with confidence scoring.
+- **CattleScan — On-Device Computer Vision for Livestock Breed Classification**  
+  Engineered an offline Flutter vision pipeline using a custom INT8-quantized TensorFlow Lite classifier and Google ML Kit for sub-second mobile inference (Ongole, Jersey, Murrah) with real-time bounding-box localization and confidence scoring.
 
-### Sentinel3 — Multimodal Agentic EHR Diagnostics
-<sub>24-hour Hackathon &nbsp;|&nbsp; Python, Machine Learning, API Integration, Docker &nbsp;|&nbsp; <a href="https://sentinel3ai.vercel.app/">sentinel3ai.vercel.app</a></sub>
+- **Sentinel3 — Multimodal Agentic EHR Diagnostics** — [sentinel3ai.vercel.app](https://sentinel3ai.vercel.app/)  
+  Combined medical image diagnostics, epidemiological outbreak detection, and agentic clinical reasoning inside a Dockerized stack. *2nd Runner-Up at 24-hour International Hackathon, Karunya Institute of Technology.*
 
-- Built a multimodal fusion framework combining medical image diagnostics, epidemiological outbreak detection, and agentic clinical reasoning.
-- Containerized the system with Docker for reproducible, portable deployment.
+</details>
 
 ## Experience & Leadership
 
@@ -81,25 +64,37 @@ B.E. in Computer Science & Engineering · CGPA: **8.6 / 10** · 2025 – Expecte
 - Mentor first-year students in Flutter and mobile app development.
 - Lead technical workshops on mobile and AI development.
 
-## Achievements
+## Education & Technical Skills
 
-- **2nd Runner-Up** — 24-hour International Hackathon, Karunya Institute of Technology *(Sentinel3)*
-- **Top 14% (476 / 3,356)** — Kaggle Playground Series: Predicting Student Health Risk *(Team: Blitz Crew)*
-- **Finalist** — AISEHack *(Flood Detection project, IBM-affiliated hackathon)*
+**PSG Institute of Technology and Applied Research, Anna University** — Coimbatore  
+B.E. in Computer Science & Engineering · CGPA: **8.6 / 10** · 2025 – Expected 2029  
+*Relevant Coursework:* Linear Algebra, Data Structures & Algorithms, Discrete Mathematics, Object-Oriented Programming, Engineering Mathematics
 
-## Certifications
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Python, C++ (Competitive Programming), Java, Dart, SQL |
+| **ML & Computer Vision** | PyTorch, TensorFlow Lite, OpenCV, scikit-learn, Google ML Kit, NumPy, Pandas, SciPy, Model Quantization & Fine-Tuning |
+| **Development & Deployment** | Docker, Linux, Flutter, Firebase, REST APIs, Git |
 
-| Certification | Issuer | Date |
+## Achievements & Certifications
+
+| Recognition / Credential | Issuer / Event | Details |
 | :--- | :--- | :--- |
+| **2nd Runner-Up** — Sentinel3 | 24-hour International Hackathon, Karunya | Award |
+| **Top 14% (476 / 3,356)** | Kaggle Playground Series: Student Health Risk | Team: Blitz Crew |
+| **Finalist** — Flood Detection | AISEHack (IBM-affiliated hackathon) | Finalist |
 | Advanced Learning Algorithms | DeepLearning.AI | Jul 2026 · `IWIVN3NM182Y` |
 | Supervised ML: Regression & Classification | DeepLearning.AI / Stanford (Andrew Ng) | Dec 2025 |
-| Qualcomm AI Upskilling Program (Edge AI Focus) | Qualcomm | Dec 2025 |
-| Flutter & Dart – The Complete Guide [2025 Edition] | Udemy | Oct 2025 |
+| Qualcomm AI Upskilling Program (Edge AI) | Qualcomm | Dec 2025 |
+| Flutter & Dart – The Complete Guide [2025] | Udemy | Oct 2025 |
 
----
+<br />
+
+<div align="center">
+  <img src="./assets/footer-line.svg" alt="Build rigorously, evaluate empirically, deploy efficiently" width="100%" />
+</div>
 
 <p align="center">
-  Open to Student Researcher internships, ML/CV collaborations, and engineering roles.<br />
   <a href="mailto:vijaykumaran2007@gmail.com">vijaykumaran2007@gmail.com</a>
   &nbsp;·&nbsp;
   <a href="https://madebyvj.web.app/">Portfolio</a>

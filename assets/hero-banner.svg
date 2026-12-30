@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Vijay Adithiya E — Machine Learning, Computer Vision, Edge AI">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F14"/>
+      <stop offset="55%" stop-color="#0D1219"/>
+      <stop offset="100%" stop-color="#0F1620"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="84%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#388BFD" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B0F14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#30363D" fill-opacity="0.45"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="248" rx="16"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .pulse { animation: pulse 2.8s ease-in-out infinite; transform-origin: 54px 48px; }
+      .orbitSlow { animation: spin 52s linear infinite; transform-origin: 1015px 125px; }
+      .orbitRev { animation: spinRev 36s linear infinite; transform-origin: 1015px 125px; }
+      .glowPulse { animation: breathe 7s ease-in-out infinite; }
+      .scanline { animation: sweepX 6.5s ease-in-out infinite; }
+      .fade1 { opacity: 1; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.25); }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+      @keyframes sweepX {
+        0% { transform: translateX(-320px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(1260px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="250" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="250" fill="url(#dots)"/>
+    <rect class="glowPulse" x="0" y="0" width="1200" height="250" fill="url(#glow)"/>
+
+    <!-- Minimalist orbital vision reticle (nod to Chandrayaan-2 & Computer Vision) -->
+    <g opacity="0.9">
+      <circle cx="1015" cy="125" r="88" fill="none" stroke="#21262D" stroke-width="1"/>
+      <circle cx="1015" cy="125" r="62" fill="none" stroke="#30363D" stroke-width="1"/>
+      <circle cx="1015" cy="125" r="34" fill="none" stroke="#30363D" stroke-width="1"/>
+      <line x1="910" y1="125" x2="1120" y2="125" stroke="#21262D" stroke-width="1"/>
+      <line x1="1015" y1="20" x2="1015" y2="230" stroke="#21262D" stroke-width="1"/>
+      <g class="orbitSlow">
+        <circle cx="1015" cy="125" r="88" fill="none" stroke="#58A6FF" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="14 26 4 22"/>
+        <circle cx="1015" cy="37" r="3.5" fill="#58A6FF"/>
+      </g>
+      <g class="orbitRev">
+        <circle cx="1015" cy="125" r="62" fill="none" stroke="#8B949E" stroke-opacity="0.45" stroke-width="1.1" stroke-dasharray="8 18"/>
+        <circle cx="1077" cy="125" r="2.6" fill="#E6EDF3" fill-opacity="0.9"/>
+      </g>
+      <rect x="1008" y="118" width="14" height="14" fill="none" stroke="#58A6FF" stroke-opacity="0.85" stroke-width="1.2"/>
+      <circle cx="1015" cy="125" r="2.2" fill="#58A6FF"/>
+    </g>
+
+    <!-- Status eyebrow -->
+    <g class="fade1">
+      <circle class="pulse" cx="54" cy="48" r="4" fill="#3FB950"/>
+      <text class="mono" x="68" y="52" font-size="12" letter-spacing="1.6" fill="#8B949E">OPEN TO STUDENT RESEARCHER INTERNSHIPS · COIMBATORE, IN</text>
+
+      <!-- Name -->
+      <text class="sans" x="50" y="122" font-size="52" font-weight="700" letter-spacing="-1.2" fill="#F0F6FC">Vijay Adithiya E</text>
+
+      <!-- Focus -->
+      <text class="sans" x="52" y="162" font-size="21" font-weight="400" fill="#58A6FF">Machine Learning<tspan fill="#484F58">  ·  </tspan>Computer Vision<tspan fill="#484F58">  ·  </tspan>Edge AI</text>
+
+      <!-- Subline -->
+      <text class="mono" x="52" y="201" font-size="13" fill="#8B949E">B.E. Computer Science @ PSG iTech (CGPA 8.6 / 10)  ·  2025–2029  ·  @vijaykumaran2007</text>
+    </g>
+
+    <!-- Subtle bottom light sweep -->
+    <rect x="0" y="248" width="1200" height="2" fill="#21262D"/>
+    <rect class="scanline" x="0" y="247" width="320" height="3" fill="url(#sweep)"/>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="248" rx="16" fill="none" stroke="#21262D" stroke-width="1.2"/>
+</svg>
