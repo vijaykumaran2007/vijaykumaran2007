@@ -81,7 +81,7 @@ Adapted as a self-animating SVG for GitHub profile README (GitHub strips HTML/CS
         72%, 84%          { transform: translateY(-82px) rotate(0deg) scale(1.04); }
       }
 
-      /* Pocket reveal: stars to real CGPA + eye slash to open */
+      /* Pocket reveal: stars to short intro + eye slash to open */
       .balStars { animation: hideOnOpen 12s ease-in-out infinite; }
       .balReal  { animation: showOnOpen 12s ease-in-out infinite; opacity: 0; }
       .eyeSlash { animation: hideOnOpen 12s ease-in-out infinite; transform-origin: 890px 368px; }
@@ -246,8 +246,8 @@ Adapted as a self-animating SVG for GitHub profile README (GitHub strips HTML/CS
     <!-- Pocket Content -->
     <g text-anchor="middle">
       <text class="balStars mono" x="890" y="314" font-size="24" letter-spacing="6" fill="#89A682">••••••</text>
-      <text class="balReal serif" x="890" y="314" font-size="25" fill="#D9EDD3">8.6 / 10 CGPA</text>
-      <text class="sans" x="890" y="340" font-size="12" font-weight="500" letter-spacing="0.4" fill="#7D9B76">PSG iTech  ·  B.E. Computer Science</text>
+      <text class="balReal serif" x="890" y="314" font-size="22" fill="#D9EDD3">ML · CV · Edge AI</text>
+      <text class="sans" x="890" y="340" font-size="12" font-weight="500" letter-spacing="0.4" fill="#7D9B76">CS Student  ·  PSG iTech</text>
 
       <!-- Eye icon: slash to open -->
       <g class="eyeSlash" transform="translate(879, 358)" fill="none" stroke="#6CE648" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.7">
