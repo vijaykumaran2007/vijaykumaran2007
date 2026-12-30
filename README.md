@@ -21,7 +21,7 @@
 ## Selected Work
 
 <div align="center">
-  <img src="./assets/projects-plate.svg" alt="Selected research and technical projects: Chandrayaan-2 Image Correspondence, AtmosFuse, CattleScan, and Sentinel3" width="100%" />
+  <img src="./assets/project-wallet.svg" alt="Animated project wallet showcasing Chandrayaan-2 Image Correspondence, AtmosFuse, Sentinel3, and CattleScan" width="100%" />
 </div>
 
 <br />

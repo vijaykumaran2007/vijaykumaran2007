@@ -1,0 +1,266 @@
+<!--
+From Uiverse.io by byllzz - https://uiverse.io/byllzz/rude-bat-50
+MIT License, Copyright (c) byllzz (Bilal Malik)
+Adapted as a self-animating SVG for GitHub profile README (GitHub strips HTML/CSS hover).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 476" width="1200" height="476" role="img" aria-label="Animated Project Wallet adapted from Uiverse.io by byllzz">
+  <defs>
+    <filter id="pocketShadow" x="-15%" y="-15%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#040805" flood-opacity="0.65"/>
+    </filter>
+    <filter id="cardShadow" x="-12%" y="-15%" width="124%" height="135%">
+      <feDropShadow dx="0" dy="-4" stdDeviation="7" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <linearGradient id="c1Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6058E8"/>
+      <stop offset="100%" stop-color="#433CA8"/>
+    </linearGradient>
+    <linearGradient id="c2Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8FD162"/>
+      <stop offset="100%" stop-color="#5E943B"/>
+    </linearGradient>
+    <linearGradient id="c3Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E7E4DC"/>
+    </linearGradient>
+    <linearGradient id="pocketGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#223B24"/>
+      <stop offset="100%" stop-color="#172A18"/>
+    </linearGradient>
+    <linearGradient id="pocketBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101D11"/>
+      <stop offset="100%" stop-color="#1A2E1B"/>
+    </linearGradient>
+    <style>
+      .serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+      .sans  { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+      /* Self-running 12s choreography echoing byllzz's hover-fan wallet */
+      .walletWrap {
+        animation: walletLift 12s cubic-bezier(0.34, 1.32, 0.64, 1) infinite;
+        transform-origin: 890px 310px;
+      }
+      @keyframes walletLift {
+        0%, 8%, 92%, 100% { transform: translateY(0px); }
+        16%, 84%          { transform: translateY(-4px); }
+      }
+
+      /* Card 1 (Back - Chandrayaan-2) */
+      .card1 {
+        animation: card1Anim 12s cubic-bezier(0.34, 1.4, 0.64, 1) infinite;
+        transform-origin: 890px 210px;
+      }
+      @keyframes card1Anim {
+        0%, 8%, 92%, 100% { transform: translateY(0px) rotate(0deg) scale(1); }
+        16%, 24%          { transform: translateY(-56px) rotate(-3deg) scale(1); }
+        30%, 46%          { transform: translateY(-74px) rotate(0deg) scale(1.04); }
+        52%, 82%          { transform: translateY(-54px) rotate(-3deg) scale(1); }
+      }
+
+      /* Card 2 (Middle - AtmosFuse) */
+      .card2 {
+        animation: card2Anim 12s cubic-bezier(0.34, 1.4, 0.64, 1) infinite;
+        transform-origin: 890px 248px;
+      }
+      @keyframes card2Anim {
+        0%, 8%, 92%, 100% { transform: translateY(0px) rotate(0deg) scale(1); }
+        16%, 46%          { transform: translateY(-34px) rotate(2deg) scale(1); }
+        52%, 66%          { transform: translateY(-88px) rotate(0deg) scale(1.04); }
+        72%, 82%          { transform: translateY(-32px) rotate(2deg) scale(1); }
+      }
+
+      /* Card 3 (Front - Sentinel3) */
+      .card3 {
+        animation: card3Anim 12s cubic-bezier(0.34, 1.4, 0.64, 1) infinite;
+        transform-origin: 890px 286px;
+      }
+      @keyframes card3Anim {
+        0%, 8%, 92%, 100% { transform: translateY(0px) rotate(0deg) scale(1); }
+        16%, 66%          { transform: translateY(-10px) rotate(0deg) scale(1); }
+        72%, 84%          { transform: translateY(-82px) rotate(0deg) scale(1.04); }
+      }
+
+      /* Pocket reveal: stars to real CGPA + eye slash to open */
+      .balStars { animation: hideOnOpen 12s ease-in-out infinite; }
+      .balReal  { animation: showOnOpen 12s ease-in-out infinite; opacity: 0; }
+      .eyeSlash { animation: hideOnOpen 12s ease-in-out infinite; transform-origin: 890px 368px; }
+      .eyeOpen  { animation: showEyeOpen 12s ease-in-out infinite; opacity: 0; transform-origin: 890px 368px; }
+      @keyframes hideOnOpen {
+        0%, 10%, 90%, 100% { opacity: 1; }
+        16%, 84%           { opacity: 0; }
+      }
+      @keyframes showOnOpen {
+        0%, 10%, 90%, 100% { opacity: 0; transform: translateY(8px); }
+        16%, 84%           { opacity: 1; transform: translateY(0px); }
+      }
+      @keyframes showEyeOpen {
+        0%, 10%, 90%, 100% { opacity: 0; transform: scale(0.75); }
+        16%, 84%           { opacity: 1; transform: scale(1.08); }
+      }
+
+      /* Left-hand legend synced to the card currently spotlighted */
+      .row1 { animation: hiRow1 12s ease-in-out infinite; }
+      .row2 { animation: hiRow2 12s ease-in-out infinite; }
+      .row3 { animation: hiRow3 12s ease-in-out infinite; }
+      @keyframes hiRow1 {
+        0%, 26%, 50%, 100% { opacity: 0.48; }
+        30%, 46%           { opacity: 1; }
+      }
+      @keyframes hiRow2 {
+        0%, 48%, 70%, 100% { opacity: 0.48; }
+        52%, 66%           { opacity: 1; }
+      }
+      @keyframes hiRow3 {
+        0%, 68%, 88%, 100% { opacity: 0.48; }
+        72%, 84%           { opacity: 1; }
+      }
+
+      /* Dynamic card detail reveal (stars to real spec) */
+      .num1H { animation: c1Hide 12s linear infinite; }
+      .num1R { animation: c1Show 12s linear infinite; opacity: 0; }
+      @keyframes c1Hide { 0%, 28%, 48%, 100% { opacity: 1; } 30%, 46% { opacity: 0; } }
+      @keyframes c1Show { 0%, 28%, 48%, 100% { opacity: 0; } 30%, 46% { opacity: 1; } }
+
+      .num2H { animation: c2Hide 12s linear infinite; }
+      .num2R { animation: c2Show 12s linear infinite; opacity: 0; }
+      @keyframes c2Hide { 0%, 50%, 68%, 100% { opacity: 1; } 52%, 66% { opacity: 0; } }
+      @keyframes c2Show { 0%, 50%, 68%, 100% { opacity: 0; } 52%, 66% { opacity: 1; } }
+
+      .num3H { animation: c3Hide 12s linear infinite; }
+      .num3R { animation: c3Show 12s linear infinite; opacity: 0; }
+      @keyframes c3Hide { 0%, 70%, 86%, 100% { opacity: 1; } 72%, 84% { opacity: 0; } }
+      @keyframes c3Show { 0%, 70%, 86%, 100% { opacity: 0; } 72%, 84% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <!-- Outer dossier hairline frame -->
+  <rect x="0" y="0" width="1200" height="476" fill="#0C0E10"/>
+  <rect x="1" y="1" width="1198" height="474" fill="none" stroke="#262B31" stroke-width="1"/>
+  <path d="M1,18 L1,1 L18,1 M1182,1 L1199,1 L1199,18 M1,458 L1,475 L18,475 M1182,475 L1199,475 L1199,458" fill="none" stroke="#D89A4E" stroke-opacity="0.7" stroke-width="1.2"/>
+
+  <!-- Subtle divider between editorial index (left) and tactile wallet (right) -->
+  <line x1="600" y1="30" x2="600" y2="446" stroke="#262B31" stroke-width="1"/>
+
+  <!-- LEFT: Synced Editorial Project Index -->
+  <text class="mono" x="48" y="56" font-size="10.5" letter-spacing="2" fill="#D89A4E">PROJECT DECK  /  01 — 04</text>
+  <text class="serif" x="46" y="98" font-size="34" fill="#ECEAE4">Selected Work</text>
+  <text class="sans" x="48" y="124" font-size="13.5" fill="#8C9096">Cards fan out and surface each project automatically inside the pocket.</text>
+
+  <line x1="48" y1="150" x2="556" y2="150" stroke="#262B31" stroke-width="1"/>
+
+  <!-- Row 01 -->
+  <g class="row1">
+    <rect x="48" y="174" width="4" height="52" rx="2" fill="#6058E8"/>
+    <text class="mono" x="66" y="188" font-size="10" letter-spacing="1.4" fill="#D89A4E">01 · SIH 2026 · ONGOING</text>
+    <text class="serif" x="66" y="212" font-size="19" fill="#ECEAE4">Chandrayaan-2 Image Correspondence</text>
+    <text class="mono" x="66" y="229" font-size="10" fill="#8C9096">OHRC · TMC-2 · IIRS  |  NISR outperformed SIFT &amp; RIFT2 (5/5)</text>
+  </g>
+
+  <line x1="48" y1="246" x2="556" y2="246" stroke="#1B1F25" stroke-width="1"/>
+
+  <!-- Row 02 -->
+  <g class="row2">
+    <rect x="48" y="264" width="4" height="52" rx="2" fill="#7EC254"/>
+    <text class="mono" x="66" y="278" font-size="10" letter-spacing="1.4" fill="#D89A4E">02 · SMART INDIA HACKATHON 2026</text>
+    <text class="serif" x="66" y="302" font-size="19" fill="#ECEAE4">AtmosFuse — AI–NWP Weather Fusion</text>
+    <text class="mono" x="66" y="319" font-size="10" fill="#8C9096">Trust Engine · P10/P50/P90 uncertainty · Closed-loop recalibration</text>
+  </g>
+
+  <line x1="48" y1="336" x2="556" y2="336" stroke="#1B1F25" stroke-width="1"/>
+
+  <!-- Row 03 -->
+  <g class="row3">
+    <rect x="48" y="354" width="4" height="52" rx="2" fill="#ECEAE4"/>
+    <text class="mono" x="66" y="368" font-size="10" letter-spacing="1.4" fill="#D89A4E">03 · 2ND RUNNER-UP · INTL. HACKATHON</text>
+    <text class="serif" x="66" y="392" font-size="19" fill="#ECEAE4">Sentinel3 — Multimodal Agentic EHR</text>
+    <text class="mono" x="66" y="409" font-size="10" fill="#8C9096">Medical diagnostics · Outbreak detection · Docker · sentinel3ai.vercel.app</text>
+  </g>
+
+  <text class="mono" x="48" y="440" font-size="10" fill="#6E747C">+  04  CATTLESCAN — Offline Flutter + INT8 TFLite breed classifier</text>
+
+  <!-- RIGHT: Tactile Stitched-Pocket Wallet (byllzz/rude-bat-50) -->
+  <text class="mono" x="900" y="54" text-anchor="middle" font-size="10" letter-spacing="1.8" fill="#6E747C">FIG 01 · STACKED PROJECT WALLET</text>
+
+  <g transform="translate(10, 12)"><g class="walletWrap">
+    <!-- Wallet Back (exact match to front pocket outer bounds so zero overhang) -->
+    <path d="M726,204 C726,184 740,174 756,174 L1024,174 C1040,174 1054,184 1054,204 L1054,344 C1054,386 1030,398 996,398 L784,398 C750,398 726,386 726,344 Z" fill="url(#pocketBack)" stroke="#2A442C" stroke-width="1"/>
+
+    <!-- Card 1: Back (Indigo - Chandrayaan-2) -->
+    <g class="card1" filter="url(#cardShadow)">
+      <rect x="742" y="132" width="296" height="156" rx="18" fill="url(#c1Grad)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+      <text class="sans" x="764" y="160" font-size="13.5" font-weight="650" letter-spacing="1.1" fill="#FFFFFF">CHANDRAYAAN-2</text>
+      <!-- Chip -->
+      <rect x="984" y="146" width="34" height="22" rx="4" fill="#FFFFFF" fill-opacity="0.2" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+      <line x1="996" y1="146" x2="996" y2="168" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1"/>
+      <line x1="984" y1="157" x2="1018" y2="157" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1"/>
+      <!-- Bottom info -->
+      <text class="mono" x="764" y="248" font-size="8.5" letter-spacing="1" fill="#FFFFFF" fill-opacity="0.72">MISSION</text>
+      <text class="sans" x="764" y="264" font-size="11.5" font-weight="600" fill="#FFFFFF">SIH 2026 · ONGOING</text>
+      <g text-anchor="end">
+        <text class="num1H mono" x="1018" y="264" font-size="12.5" letter-spacing="1.2" fill="#FFFFFF">•••• 05/05</text>
+        <text class="num1R mono" x="1018" y="264" font-size="11.5" letter-spacing="0.6" fill="#FFFFFF">NISR 5/5 BEST</text>
+      </g>
+    </g>
+
+    <!-- Card 2: Middle (Sage Green - AtmosFuse) -->
+    <g class="card2" filter="url(#cardShadow)">
+      <rect x="742" y="170" width="296" height="156" rx="18" fill="url(#c2Grad)" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1"/>
+      <text class="sans" x="764" y="198" font-size="13.5" font-weight="700" letter-spacing="1.1" fill="#0F2410">ATMOSFUSE</text>
+      <!-- Chip -->
+      <rect x="984" y="184" width="34" height="22" rx="4" fill="#0F2410" fill-opacity="0.14" stroke="#0F2410" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="996" y1="184" x2="996" y2="206" stroke="#0F2410" stroke-opacity="0.18" stroke-width="1"/>
+      <line x1="984" y1="195" x2="1018" y2="195" stroke="#0F2410" stroke-opacity="0.18" stroke-width="1"/>
+      <!-- Bottom info -->
+      <text class="mono" x="764" y="286" font-size="8.5" letter-spacing="1" fill="#0F2410" fill-opacity="0.68">PIPELINE</text>
+      <text class="sans" x="764" y="302" font-size="11.5" font-weight="700" fill="#0F2410">AI–NWP FUSION</text>
+      <g text-anchor="end">
+        <text class="num2H mono" x="1018" y="302" font-size="12.5" letter-spacing="1.2" fill="#0F2410">•••• P90</text>
+        <text class="num2R mono" x="1018" y="302" font-size="11.5" letter-spacing="0.5" fill="#0F2410">P10/P50/P90</text>
+      </g>
+    </g>
+
+    <!-- Card 3: Front (Ivory White - Sentinel3) -->
+    <g class="card3" filter="url(#cardShadow)">
+      <rect x="742" y="208" width="296" height="156" rx="18" fill="url(#c3Grad)" stroke="#D4CFC4" stroke-width="1"/>
+      <text class="sans" x="764" y="236" font-size="13.5" font-weight="700" letter-spacing="1.1" fill="#003087">SENTI<tspan fill="#0079C1">NEL3</tspan></text>
+      <!-- Chip -->
+      <rect x="984" y="222" width="34" height="22" rx="4" fill="#000000" fill-opacity="0.06" stroke="#000000" stroke-opacity="0.12" stroke-width="1"/>
+      <line x1="996" y1="222" x2="996" y2="244" stroke="#000000" stroke-opacity="0.1" stroke-width="1"/>
+      <line x1="984" y1="233" x2="1018" y2="233" stroke="#000000" stroke-opacity="0.1" stroke-width="1"/>
+      <!-- Bottom info -->
+      <text class="mono" x="764" y="324" font-size="8.5" letter-spacing="1" fill="#6F7A82">HONOR</text>
+      <text class="sans" x="764" y="340" font-size="11.5" font-weight="700" fill="#003087">2ND RUNNER-UP</text>
+      <g text-anchor="end">
+        <text class="num3H mono" x="1018" y="340" font-size="12.5" letter-spacing="1.2" fill="#003087">•••• EHR</text>
+        <text class="num3R mono" x="1018" y="340" font-size="11" letter-spacing="0.4" fill="#0079C1">DOCKER · LIVE</text>
+      </g>
+    </g>
+
+    <!-- Front Stitched Leather Pocket (exact silhouette geometry from byllzz/rude-bat-50) -->
+    <g transform="translate(726, 222) scale(1.1714, 1.1125)" filter="url(#pocketShadow)">
+      <path d="M 0 20 C 0 10, 5 10, 10 10 C 20 10, 25 25, 40 25 L 240 25 C 255 25, 260 10, 270 10 C 275 10, 280 10, 280 20 L 280 120 C 280 155, 260 160, 240 160 L 40 160 C 20 160, 0 155, 0 120 Z" fill="url(#pocketGrad)"/>
+      <path d="M 8 22 C 8 16, 12 16, 15 16 C 23 16, 27 29, 40 29 L 240 29 C 253 29, 257 16, 265 16 C 268 16, 272 16, 272 22 L 272 120 C 272 150, 255 152, 240 152 L 40 152 C 25 152, 8 152, 8 120 Z" fill="none" stroke="#466442" stroke-width="1.4" stroke-dasharray="6 4"/>
+    </g>
+
+    <!-- Pocket Content -->
+    <g text-anchor="middle">
+      <text class="balStars mono" x="890" y="314" font-size="24" letter-spacing="6" fill="#89A682">••••••</text>
+      <text class="balReal serif" x="890" y="314" font-size="25" fill="#D9EDD3">8.6 / 10 CGPA</text>
+      <text class="sans" x="890" y="340" font-size="12" font-weight="500" letter-spacing="0.4" fill="#7D9B76">PSG iTech  ·  B.E. Computer Science</text>
+
+      <!-- Eye icon: slash to open -->
+      <g class="eyeSlash" transform="translate(879, 358)" fill="none" stroke="#6CE648" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.7">
+        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+        <circle cx="12" cy="12" r="3"/>
+        <line x1="3" y1="3" x2="21" y2="21"/>
+      </g>
+      <g class="eyeOpen" transform="translate(879, 358)" fill="none" stroke="#6CE648" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+        <circle cx="12" cy="12" r="3"/>
+      </g>
+    </g>
+  </g></g>
+
+  <text class="mono" x="900" y="450" text-anchor="middle" font-size="9" letter-spacing="0.8" fill="#4E555E">ADAPTED FROM UIVERSE.IO BY BYLLZZ (MIT)</text>
+</svg>
